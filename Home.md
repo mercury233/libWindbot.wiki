@@ -1,1 +1,1 @@
-Welcome to the libWindbot wiki!
+Gugugu, Welcome to the libWindbot wiki!
